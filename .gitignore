@@ -14,7 +14,7 @@ venv/
 .vscode/
 
 # Streamlit
-.streamlit/
+.streamlit/secrets.toml
 
 # OS files
 .DS_Store

@@ -109,6 +109,40 @@ def style_base_layout():
             button:hover{
                 transform :scale(1.05)}
         </style>  
+        
+        /* ---------- Text Input ---------- */
+
+div[data-baseweb="input"] {
+    background: white !important;
+    border-radius: 12px !important;
+}
+
+div[data-baseweb="input"] input {
+    background: white !important;
+    color: black !important;
+}
+
+div[data-baseweb="input"] input::placeholder {
+    color: gray !important;
+}
+
+/* Password input */
+
+div[data-baseweb="base-input"] {
+    background: white !important;
+}
+
+div[data-baseweb="base-input"] input {
+    background: white !important;
+    color: black !important;
+}
+
+/* Remove dark background */
+
+div[data-baseweb="input"] > div {
+    background: white !important;
+}
 
                 """
             ,unsafe_allow_html=True)
+    
